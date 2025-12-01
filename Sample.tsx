@@ -49,13 +49,16 @@ export default function Sample() {
     setNumPages(nextNumPages);
   }
 
+const pdfFiles = import.meta.glob('./static/*.pdf');
+  const pdfList = Object.keys(pdfFiles).map((file) => file.split('/').pop() || '');
+
   return (
     <div className="Example">
       <header>
         <h1>react-pdf sample page</h1>
         <p>Viewing: {pdfParam}</p>
         <nav className="Example__nav">
-          {['examples.pdf', 'learning.pdf'].map((fileName) => (
+          {pdfList.map((fileName) => (
             <a
               key={fileName}
               href={`?pdf=${fileName}`}
