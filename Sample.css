@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.Example {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.Example header {
+  background-color: #252526;
+  border-bottom: 1px solid #333;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.Example header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  color: #fff;
+  letter-spacing: -0.025em;
+}
+
+.Example header p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.Example__nav {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.Example__nav a {
+  text-decoration: none;
+  color: #aaa;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.Example__nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.Example__nav a.active {
+  background-color: #3b82f6;
+  color: white;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+.Example__container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background-color: #1e1e1e;
+}
+
+.Example__container__document {
+  width: 100%;
+  max-width: 900px;
+  background-color: #525659;
+  border-radius: 8px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.Example__container__document .react-pdf__Document {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.Example__container__document .react-pdf__Page {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.Example__container__document .react-pdf__message {
+  padding: 2rem;
+  color: #fff;
+  text-align: center;
+}
